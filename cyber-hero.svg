@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <defs>
+    <radialGradient id="frameBg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#0D1624" />
+      <stop offset="65%" stop-color="#05080F" />
+      <stop offset="100%" stop-color="#000000" />
+    </radialGradient>
+
+    <clipPath id="heroClip">
+      <rect x="130" y="18" width="540" height="284" rx="14" />
+    </clipPath>
+
+    <filter id="neonBorderGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .hud-txt {
+      font-family: 'Courier New', monospace;
+      font-size: 10px;
+      fill: #00E5FF;
+      opacity: 0.25;
+    }
+    .hud-crimson {
+      font-family: 'Courier New', monospace;
+      font-size: 10px;
+      fill: #FF1E56;
+      opacity: 0.35;
+    }
+
+    @keyframes subtleFloat {
+      0%, 100% { transform: translate(0px, 0px) scale(1.015); }
+      50% { transform: translate(0px, -4px) scale(1.025); }
+    }
+
+    @keyframes borderPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+    }
+
+    @keyframes sparkDrift {
+      0% { transform: translateY(0px); opacity: 0.2; }
+      50% { opacity: 0.85; }
+      100% { transform: translateY(-18px); opacity: 0; }
+    }
+
+    .hero-motion {
+      transform-origin: 400px 160px;
+      animation: subtleFloat 5.5s ease-in-out infinite;
+    }
+    .frame-glow {
+      animation: borderPulse 3.6s ease-in-out infinite;
+    }
+    .spark-1 { animation: sparkDrift 3.2s linear infinite; }
+    .spark-2 { animation: sparkDrift 4.1s linear 1.1s infinite; }
+    .spark-3 { animation: sparkDrift 3.7s linear 2.2s infinite; }
+  </style>
+
+  <rect width="800" height="320" rx="16" fill="url(#frameBg)" stroke="#182232" stroke-width="1.5" />
+
+  <text x="18" y="34" class="hud-txt">SYS://MYRIAMKHO</text>
+  <text x="18" y="50" class="hud-crimson">OPTIC: LOCKED</text>
+  <text x="678" y="34" class="hud-crimson">SISR // SEC_OPS</text>
+  <text x="678" y="50" class="hud-txt">ROOTME: MKO44</text>
+
+  <g clip-path="url(#heroClip)">
+    <g class="hero-motion">
+      
+    </g>
+
+    <circle cx="175" cy="250" r="1.8" fill="#FF1E56" class="spark-1" />
+    <circle cx="625" cy="240" r="1.8" fill="#00E5FF" class="spark-2" />
+    <circle cx="595" cy="270" r="1.5" fill="#FF1E56" class="spark-3" />
+  </g>
+
+  <rect x="130" y="18" width="540" height="284" rx="14" fill="none" stroke="#FF1E56" stroke-width="1.4" filter="url(#neonBorderGlow)" class="frame-glow" />
+</svg>
