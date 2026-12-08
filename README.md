@@ -6,7 +6,7 @@
 <br/>
 
 <!-- PERSONNAGE CYBERPUNK EN LÉGER MOUVEMENT -->
-<img src="https://raw.githubusercontent.com/MyriamKho/MyriamKho/main/cyber-hero.svg" alt="Myriam Khorchani Cyberpunk Visual" width="680" />
+<img src="https://raw.githubusercontent.com/MyriamKho/MyriamKho/main/cyber-hero.svg](https://raw.githubusercontent.com/MyriamKho/MyriamKho/refs/heads/main/pdp.jfif)" alt="Myriam Khorchani Cyberpunk Visual" width="680" />
 
 <br/>
 
