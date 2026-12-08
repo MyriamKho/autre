@@ -1,105 +1,34 @@
-<p align="center">
-  <img src="./banner.svg" alt="Myriam Khorchani, BTS SIO SISR, systèmes et réseaux" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Statut-en%20recherche%20d'alternance-FF4D9D?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Formation-BTS%20SIO%20SISR-58A6FF?style=for-the-badge&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Rythme-1%20sem.%20%2F%201%20sem.-F9A8D4?style=for-the-badge&labelColor=0D1117" />
-</p>
+<!-- BANNIÈRE DYNAMIQUE (TYPING EFFECT) -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=00F0FF&center=true&vCenter=true&repeat=true&width=820&height=65&lines=MYRIAM+KHORCHANI+%7C+SYS+%26+NET+ENGINEER;TECHNICIENNE+SYST%C3%88MES+%26+R%C3%89SEAUX+EN+APPRENTISSAGE;BTS+SIO+SISR+%E2%80%A2+CYBERS%C3%89CURIT%C3%89+%E2%80%A2+ROOT-ME" alt="Myriam Khorchani Banner" />
 
----
+<br/>
 
-## Profil
+<!-- PERSONNAGE CYBERPUNK EN LÉGER MOUVEMENT -->
+<img src="https://raw.githubusercontent.com/MyriamKho/MyriamKho/main/cyber-hero.svg" alt="Myriam Khorchani Cyberpunk Visual" width="680" />
 
-```bash
-myriam@angers:~$ cat profil.txt
-nom         : Myriam Khorchani
-formation   : BTS SIO option SISR, My Digital School (Angers)
-objectif    : alternance, systèmes et réseaux
-rythme      : 1 semaine école / 1 semaine entreprise
-lieu        : Angers, mobile sur tout Angers
-statut      : disponible
-```
+<br/>
 
----
+<!-- BADGES STATUT & IDENTITÉ -->
+<img src="https://img.shields.io/badge/ROLE-Technicienne%20Syst%C3%A8mes%20%26%20R%C3%A9seaux%20(Apprentissage)-090D16?style=for-the-badge&logo=linux&logoColor=00F0FF&labelColor=0D1117" alt="Role Badge"/>
+<img src="https://img.shields.io/badge/CURSUS-BTS%20SIO%20SISR-120810?style=for-the-badge&logo=gnu-bash&logoColor=FF2A5F&labelColor=0D1117" alt="BTS SIO SISR"/>
+<img src="https://img.shields.io/badge/ROOT--ME-Mko44-051612?style=for-the-badge&logo=hackthebox&logoColor=00FF88&labelColor=0D1117" alt="Root-Me Mko44"/>
 
-## Compétences
+<br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FF4D9D?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-en%20cours-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-notions-F9A8D4?style=flat-square&labelColor=0D1117" />
-</p>
+<!-- LIENS DE CONTACT & PROFILS -->
+<a href="https://www.linkedin.com/in/myriam-khorchani-855453433/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Myriam%20Khorchani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:myriamkhorchani71@gmail.com">
+  <img src="https://img.shields.io/badge/Email-myriamkhorchani71%40gmail.com-FF2A5F?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/MyriamKho" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-MyriamKho-161B22?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub"/>
+</a>
+<a href="https://www.root-me.org/Mko44" target="_blank">
+  <img src="https://img.shields.io/badge/Root--Me-Mko44-00FF88?style=for-the-badge&logo=shield&logoColor=05080F" alt="Root-Me"/>
+</a>
 
-| Domaine | Détail | Niveau |
-|---|---|---|
-| Support utilisateurs | Traitement des demandes, dépannage | Pratiqué en stage |
-| Gestion de parc | Postes, matériel | Pratiqué en stage |
-| Windows | Prise en main de l'environnement | Prise en main |
-| Linux | Prise en main de l'environnement | Prise en main |
-| Réseaux | Modèle TCP/IP | Notions |
-| Python | Bases du langage | En cours |
-
-**Savoir-être**
-
-<img src="https://img.shields.io/badge/Travail%20d'%C3%A9quipe-FF4D9D?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Rigueur-58A6FF?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Autonomie-F9A8D4?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/Sens%20du%20service-A371F7?style=flat-square&labelColor=0D1117" />
-
----
-
-## Formation
-
-| Période | Diplôme | Établissement |
-|---|---|---|
-| 2026 - | BTS SIO option SISR | My Digital School, Angers |
-| 2025 - 2026 | Licence PluriPASS | Université d'Angers |
-| 2025 | Baccalauréat général (Maths, HGGSP) | - |
-
----
-
-## Expériences en informatique
-
-| Période | Structure | Missions |
-|---|---|---|
-| 2025 - 2026 | Service informatique, Université d'Angers (stage) | Support aux utilisateurs, découverte du parc informatique et du réseau |
-| 2025 | Service informatique, mairie de Saumur (stage) | Gestion du parc informatique : postes, matériel |
-
-## Autres expériences
-
-| Période | Poste | Structure |
-|---|---|---|
-| Mai - août 2026 | Agente d'entretien | ABER Propreté |
-| 2026 | Employée de caisse (intérim) | Action |
-| 2025 | Employée polyvalente, restauration rapide | L'Express |
-
----
-
-## Auto-formation
-
-```bash
-$ ls ~/formation
-python/          # MOOC Rebond Sup / FUN MOOC (en cours)
-reseaux-tcpip/   # notions de base
-windows-linux/   # prise en main des deux environnements
-```
-
-<!--
-## Projets
-- [Nom du projet](lien) : une phrase sur ce que ça fait
-Décommente cette section quand tu as un vrai dépôt à montrer.
--->
-
----
-
-## Contact
-
-```bash
-$ contact --me
-```
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Myriam%20Khorchani-FF4D9D?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/myriam-khorchani-855453433)
-[![Email](https://img.shields.io/badge/Email-myriamkhorchani71%40gmail.com-58A6FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:myriamkhorchani71@gmail.com)
+</div>
